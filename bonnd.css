@@ -1,0 +1,46 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #1A1D26;
+    color: white;
+    margin: 0;
+    padding: 0;
+
+}
+
+header{
+    background-color: black;
+    text-align: left;
+    padding:  15px 10px;
+    border-radius: 50px ;
+    
+
+}
+
+header ul li a{
+    padding: 20px;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+   
+}
+header ul {
+    display: flex;
+    text-align: center;
+    list-style: none;
+    justify-content: center;
+    
+
+}
+.hombre {
+    text-align: center;
+}
+.mujer{
+    text-align: center;
+}
+
+    
+    
+
+    
+
+
